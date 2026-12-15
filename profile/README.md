@@ -1,8 +1,9 @@
 # 启门安全 QiMenSec 🛡️
-
+<img width="1114" height="1411" alt="霓虹骷髅黑客终端" src="https://github.com/user-attachments/assets/1da0297d-b4bc-4a88-93d3-c0e4cf73a70c" />
 安全学习与研究小组。
 
 ## 方向
+
 
 - 🔍 逆向工程
 - 🧪 POC / 漏洞复现
